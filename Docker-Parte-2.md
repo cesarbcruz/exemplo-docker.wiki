@@ -33,4 +33,4 @@ docker run -it -p 8080:80 ubuntu/apache bash
 apachectl start
 
 ### Agora basta acessar a url no browser da sua maquina:
-localhost:8080 
+http://localhost:8080 
