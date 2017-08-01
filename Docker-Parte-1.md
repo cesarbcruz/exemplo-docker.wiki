@@ -33,3 +33,4 @@ http://localhost ou http://127.0.0.1
 * docker run: cria os containers,
 * docker pull: faz o download de imagens,
 * docker ps: acompanha os containers em execução.
+* docker version: para obter a versão do docker
