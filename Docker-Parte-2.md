@@ -19,3 +19,12 @@ docker rm $(docker ps -q -a) -f
 ### Comando para remover imagens:
 sudo docker rmi <IMAGE_ID>
 exemplo: sudo docker rmi 14f60031763d
+
+### Comando para criar uma nova imagem "fork" a partir de uma imagem existente:
+1. docker run -it ubuntu bash
+2. apt-get update && apt-get install -y apache2
+3. docker commit -m "instalação do apache" [nome ou id do container] [imagem]/apache
+4. docker images
+
+### Criando um container para a nova imagem criada, mas agora mapeando a porta 8080 local para apontar para a porta 80 da imagem:
+docker run -it -p 8080:80 ubuntu/apache bash
