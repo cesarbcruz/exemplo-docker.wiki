@@ -15,3 +15,7 @@ exemplo: sudo docker rm distracted_swanson
 
 ### Comando para remover todos os containers, logado como root no terminal:
 docker rm $(docker ps -q -a) -f
+
+### Comando para remover imagens:
+sudo docker rmi <IMAGE_ID>
+exemplo: sudo docker rmi 14f60031763d
