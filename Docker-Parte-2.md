@@ -28,3 +28,5 @@ exemplo: sudo docker rmi 14f60031763d
 
 ### Criando um container para a nova imagem criada, mas agora mapeando a porta 8080 local para apontar para a porta 80 da imagem:
 docker run -it -p 8080:80 ubuntu/apache bash
+
+apachectl start
