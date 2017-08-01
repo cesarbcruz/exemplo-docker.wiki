@@ -28,3 +28,8 @@ docker run --name blog-alura --link database:mysql -e WORDPRESS_DB_PASSWORD=test
 ### O blog já foi criado e já está funcionando! Vamos verificar isso pelo navegador através do ip da máquina local:
 http://localhost ou http://127.0.0.1
 
+### Revisando alguns comandos do docker:
+* docker images: lista toda as imagens, como seus nomes criados aleatoriamente ou não,
+* docker run: cria os containers,
+* docker pull: faz o download de imagens,
+* docker ps: acompanha os containers em execução.
