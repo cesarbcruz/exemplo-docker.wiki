@@ -25,5 +25,6 @@ docker run --name blog-alura --link database:mysql -e WORDPRESS_DB_PASSWORD=test
 * Da mesma forma que passamos uma senha para o container do MySQL, pasaremos a mesma aqui para -e WORDPRESS_DB_PASSWORD
 * Queremos que o container rode na porta 80 do servidor, então fazemos -p 80:80. A primeira é a porta da máquina local e a segunda a do container. Dentro do container do WordPress vai existir um Web Server do Apache.
 
-### O blog já foi criado e já está funcionando! Vamos verificar isso pelo navegador, fugindo um pouco do Docker. Escrevemos o ip da máquina local e a opção de lingua do WordPress aparece para nós:
+### O blog já foi criado e já está funcionando! Vamos verificar isso pelo navegador através do ip da máquina local:
+http://localhost ou http://127.0.0.1
 
