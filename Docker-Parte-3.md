@@ -10,4 +10,4 @@ docker build -t ubuntu/apache .
 ### Criando um container com essa nova imagem
 sudo docker run -d -p 80:80 ubuntu/apache
 
-### Criando um container com essa nova imagem
+### Depois disso é so acessar o ip localhost no browser para verificar se o container subiu corretamente e o serviço apache está em execução.
